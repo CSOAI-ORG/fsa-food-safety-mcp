@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/fsa-food-safety-mcp -->
-[![MCP Scorecard: 88/100](https://img.shields.io/badge/proofof.ai-88%2F100-5b21b6)](https://proofof.ai/scorecard/fsa-food-safety-mcp.html)
 
 # Fsa Food Safety MCP
 
@@ -75,7 +74,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
-
 
 ## Configuration
 
